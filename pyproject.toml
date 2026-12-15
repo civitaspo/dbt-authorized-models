@@ -5,7 +5,7 @@ description = "Test tooling for dbt-authorized-models"
 requires-python = ">=3.10"
 dependencies = [
     "dbt-core>=1.12,<1.13",
-    "dbt-duckdb>=1.11,<1.12",
+    "dbt-duckdb>=1.12,<1.13",
 ]
 
 [tool.uv]
