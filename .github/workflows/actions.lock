@@ -26,7 +26,7 @@ workflows:
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'jdx/mise-action@c2a87611a18de5b3828c5652fe268e992400cb5c'
     '.github/workflows/wc-pr-title.yml':
-        - 'amannn/action-semantic-pull-request@66e72920af32222769c386d81f89656ebcb6d6d5'
+        - 'amannn/action-semantic-pull-request@b0fd9c20aede61f407aa35cbbc880859a51ceac5'
     '.github/workflows/workflow_call_pr.yml': []
     '.github/workflows/workflow_call_push.yml': []
 dependencies:
@@ -50,9 +50,9 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'amannn/action-semantic-pull-request@66e72920af32222769c386d81f89656ebcb6d6d5':
-        ref: 'v6.1.4'
-        commit: 'sha1-66e72920af32222769c386d81f89656ebcb6d6d5'
+    'amannn/action-semantic-pull-request@b0fd9c20aede61f407aa35cbbc880859a51ceac5':
+        ref: 'v6.1.5'
+        commit: 'sha1-b0fd9c20aede61f407aa35cbbc880859a51ceac5'
         owner_id: 4038316
         repo_id: 220418983
     'civitaspo/csm-ci-actions@85d8fc79ef0ca89ec4cc073d142dab75ebe09a66':
